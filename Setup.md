@@ -1,0 +1,1 @@
+To setup the tag manager, add two sphere colliders in your Photon player. (under left and right hand, not under cosmetics) Afterwards, put the tag manager script on your photon player, and assign everything appropriately. Finally, add a capsule collider on the photon player and make sure its on is trigger (same with the other triggers)
